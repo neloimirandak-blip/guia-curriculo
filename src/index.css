@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-display {
+    font-family: 'Plus Jakarta Sans', 'Outfit', sans-serif;
+    letter-spacing: -0.02em;
+  }
+  .font-handwriting {
+    font-family: 'Caveat', cursive, sans-serif;
+  }
+  .font-sans-clean {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+
+  .purple-glow {
+    box-shadow: 0 0 35px -5px rgba(168, 85, 247, 0.45);
+  }
+
+  .purple-glow-sm {
+    box-shadow: 0 0 15px -3px rgba(168, 85, 247, 0.3);
+  }
+
+  .text-purple-gradient {
+    background: linear-gradient(135deg, #E9D5FF 0%, #C084FC 50%, #A855F7 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .card-legacy {
+    background-color: #0d0a17;
+    border: 1px solid rgba(168, 85, 247, 0.2);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  }
+
+  .card-legacy:hover {
+    border-color: rgba(168, 85, 247, 0.4);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
